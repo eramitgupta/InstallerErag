@@ -4,12 +4,6 @@
 </center>
 InstallerErag packages can be seamlessly integrated into any Laravel project. Designed for simplicity, this package allows you to dynamically configure essential settings such as:
 
-<!-- saas-laravel:start -->
-
-> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=InstallerErag), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
-
-<!-- saas-laravel:end -->
-
 - Minimum PHP version required
 - PHP execution
 - Default Laravel folder permissions
@@ -17,6 +11,12 @@ InstallerErag packages can be seamlessly integrated into any Laravel project. De
 - Custom account form
 
 Additionally, InstallerErag automates database migrations and seeding processes.
+
+<!-- saas-laravel:start -->
+
+> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=InstallerErag), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
+
+<!-- saas-laravel:end -->
 
 ![Laravel-InstallerErag](https://github.com/user-attachments/assets/43c68ea8-1544-4616-ba07-2462cfe384f4)
 
